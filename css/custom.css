@@ -1,0 +1,46 @@
+/* custom.css */
+
+:root {
+    --color-primary: #2A9D8F;    /* Verde turquesa (mar de Margarita) */
+    --color-secondary: #E76F51;  /* Coral (atardeceres de la isla) */
+    --color-accent: #F4A261;     /* Arena cálida */
+    --color-light: #F1FAEE;      /* Crema suave */
+    --color-dark: #1D3557;       /* Azul profundo (océano) */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fafafa;
+}
+
+.bg-primary { background-color: var(--color-primary) !important; }
+.text-primary { color: var(--color-primary) !important; }
+.btn-primary { background-color: var(--color-primary); border-color: var(--color-primary); }
+.btn-primary:hover { background-color: #228a7d; border-color: #228a7d; }
+
+.btn-secondary { background-color: var(--color-secondary); border-color: var(--color-secondary); }
+.btn-secondary:hover { background-color: #d65a42; border-color: #d65a42; }
+
+.btn-accent { background-color: var(--color-accent); border-color: var(--color-accent); }
+.btn-accent:hover { background-color: #e8944a; border-color: #e8944a; }
+
+.card { border-radius: 12px; overflow: hidden; transition: transform 0.3s; }
+.card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+
+.hover-scale { transition: transform 0.3s; }
+.hover-scale:hover { transform: scale(1.03); }
+
+#aiBanner {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+    color: white;
+    border-radius: 0;
+}
+
+.badge-notification {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: var(--color-secondary);
+    color: white;
+    font-weight: bold;
+}

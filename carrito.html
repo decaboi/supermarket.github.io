@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Carrito — Margarita Market</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/custom.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER (igual que index.html) -->
+    <header class="bg-primary text-white py-3 shadow-sm">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center">
+                <img src="images/logo.png" alt="Logo" height="40">
+                <h1 class="h4 mb-0 ms-2">Margarita Market</h1>
+            </div>
+            <div>
+                <a href="index.html" class="btn btn-outline-light me-2">Seguir Comprando</a>
+                <button class="btn btn-warning" id="btnCart">
+                    🛒 Carrito <span class="badge bg-dark" id="cartCount">3</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container py-5">
+        <h2 class="mb-4">🛒 Tu Carrito de Compras</h2>
+
+        <div id="cartItems" class="mb-4">
+            <!-- JS inyectará los items del carrito desde localStorage -->
+            <div class="alert alert-info">Tu carrito está vacío.</div>
+        </div>
+
+        <!-- IA SUGERIDA: "QUIZÁS TAMBIÉN TE INTERESE..." -->
+        <section class="mb-5">
+            <h4>🧠 IA: Quizás también necesites...</h4>
+            <div class="row row-cols-2 row-cols-md-4 g-3" id="cartRecommendations">
+                <!-- JS inyectará sugerencias contextuales -->
+            </div>
+        </section>
+
+        <div class="row">
+            <div class="col-md-8"></div>
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5>Resumen</h5>
+                        <hr>
+                        <div class="d-flex justify-content-between">
+                            <span>Subtotal (3 items):</span>
+                            <strong id="cartSubtotal">Bs. 120.000</strong>
+                        </div>
+                        <div class="d-flex justify-content-between">
+                            <span>Envío:</span>
+                            <strong id="cartShipping">Bs. 5.000</strong>
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-between fs-5">
+                            <span>Total:</span>
+                            <strong id="cartTotal">Bs. 125.000</strong>
+                        </div>
+                        <button class="btn btn-success w-100 mt-3" id="btnCheckout">Proceder al Pago →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/cart.js"></script>
+    <script src="js/ai-recommender.js"></script>
+
+</body>
+</html>

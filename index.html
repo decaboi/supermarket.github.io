@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Margarita Market — Tu Supermercado Inteligente</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/custom.css" rel="stylesheet">
+    <link href="css/responsive.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="bg-primary text-white py-3 shadow-sm">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center">
+                <img src="images/logo.png" alt="Logo Margarita Market" height="40">
+                <h1 class="h4 mb-0 ms-2">Margarita Market</h1>
+            </div>
+            <div>
+                <button class="btn btn-outline-light me-2" id="btnLogin">Iniciar Sesión</button>
+                <button class="btn btn-warning" id="btnCart">
+                    🛒 Carrito <span class="badge bg-dark" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- BANNER IA CONTEXTUAL -->
+    <section class="p-4 bg-light text-center" id="aiBanner">
+        <div class="container">
+            <h2 class="display-6">☀️ Hoy hace calor en Porlamar...</h2>
+            <p class="lead">Te recomendamos: Agua mineral, helados y cervezas frías. ¡Aprovecha envío express en 30 min!</p>
+            <button class="btn btn-success">Ver recomendaciones del día →</button>
+        </div>
+    </section>
+
+    <!-- CATEGORÍAS DESTACADAS -->
+    <section class="py-5">
+        <div class="container">
+            <h3 class="mb-4">Categorías Populares</h3>
+            <div class="row row-cols-2 row-cols-md-4 g-4">
+                <div class="col">
+                    <a href="catalogo.html?cat=frescos" class="text-decoration-none">
+                        <div class="card h-100 shadow-sm hover-scale">
+                            <img src="images/banners/frescos.jpeg" class="card-img-top" alt="Frescos">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Frescos</h5>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="catalogo.html?cat=bebidas" class="text-decoration-none">
+                        <div class="card h-100 shadow-sm hover-scale">
+                            <img src="images/banners/bebidas.jpeg" class="card-img-top" alt="Bebidas">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Bebidas</h5>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="catalogo.html?cat=lacteos" class="text-decoration-none">
+                        <div class="card h-100 shadow-sm hover-scale">
+                            <img src="images/banners/lacteos.jpeg" class="card-img-top" alt="Lácteos">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Lácteos</h5>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="catalogo.html?cat=limpieza" class="text-decoration-none">
+                        <div class="card h-100 shadow-sm hover-scale">
+                            <img src="images/banners/limpieza.jpeg" class="card-img-top" alt="Limpieza">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Limpieza</h5>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTOS RECOMENDADOS POR IA -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <h3 class="mb-4">✨ Recomendados para ti (IA Personalizada)</h3>
+            <div class="row row-cols-2 row-cols-md-5 g-4" id="aiRecommendations">
+                <!-- JS inyectará productos aquí dinámicamente -->
+                <div class="col text-center">Cargando recomendaciones...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Margarita Market</h5>
+                    <p>El primer supermercado inteligente de la isla. Compra desde casa, recibe en tu puerta.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Soporte</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white">WhatsApp: +58 412-XXX-XXXX</a></li>
+                        <li><a href="#" class="text-white">decaboiseam@gmail.com.com</a></li>
+                        <li><a href="#" class="text-white">Preguntas frecuentes</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Descarga la App</h5>
+                    <p>Próximamente en App Store y Google Play.</p>
+                    <img src="images/app-qr.png" alt="QR App" width="100">
+                </div>
+            </div>
+            <hr class="bg-light">
+            <p class="text-center mb-0">© 2025 Margarita Market — Hecho con ❤️ en Margarita, Venezuela.</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="js/ai-recommender.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

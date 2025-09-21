@@ -1,0 +1,26 @@
+/margarita-market-vitrina/
+│
+├── index.html                 ← Landing + IA contextual
+├── catalogo.html              ← Listado de productos con filtros
+├── producto-detalle.html      ← Vista individual de producto
+├── carrito.html               ← Carrito con sugerencias IA
+├── login.html                 ← Formulario de acceso (simulado)
+├── perfil.html                ← Perfil de usuario (simulado)
+├── css/
+│   ├── bootstrap.min.css
+│   ├── custom.css             ← Tu estilo personalizado (colores, hover, etc.)
+│   └── responsive.css         ← Adaptación móvil/tablet
+├── js/
+│   ├── main.js                ← Eventos globales, inicialización
+│   ├── ai-recommender.js      ← IA simulada (contexto, historial, sugerencias)
+│   ├── cart.js                ← Gestión de carrito (localStorage)
+│   └── products-data.js       ← Base de datos simulada en JSON (productos, tiendas)
+├── images/
+│   ├── logo.png
+│   ├── banners/
+│   ├── products/
+│   └── app-qr.png
+├── .github/
+│   └── FUNDING.yml            ← Opcional: para recibir apoyo en GitHub
+├── README.md                  ← ¡Muy importante! Lo creamos juntos abajo
+└── LICENSE                    ← MIT License (recomendado)

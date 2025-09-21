@@ -1,0 +1,25 @@
+/margarita-market/
+│
+├── /css/
+│   ├── bootstrap.min.css
+│   ├── custom.css          ← Tu Bootstrap modificado + estilos propios
+│   └── responsive.css
+│
+├── /js/
+│   ├── main.js             ← Lógica principal (eventos, carrito, IA ligera)
+│   ├── ai-recommender.js   ← Módulo de recomendaciones (simulado por ahora)
+│   └── cart.js             ← Gestión del carrito (localStorage)
+│
+├── /images/
+│   ├── logo.png
+│   ├── banners/
+│   └── products/
+│
+├── index.html              ← Página de inicio
+├── catalogo.html           ← Catálogo de productos
+├── producto-detalle.html   ← Vista de producto individual
+├── carrito.html            ← Carrito de compras
+├── checkout.html           ← Proceso de pago
+├── perfil.html             ← Perfil de usuario + historial
+├── proveedores.html        ← Panel para tiendas locales (solo acceso logueado)
+└── login.html              ← Login / Registro
